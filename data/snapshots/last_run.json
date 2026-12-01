@@ -1,25 +1,25 @@
 {
-  "task": "fundamentals",
+  "task": "company",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": null,
+    "limit": 60,
     "query": null
   },
-  "started_utc": "2026-11-28 19:16:51",
-  "finished_utc": "2026-11-28 19:20:15",
+  "started_utc": "2026-12-01 00:02:15",
+  "finished_utc": "2026-12-01 00:07:10",
   "exit_code": 1,
   "steps": [
     {
-      "name": "fundamentals",
+      "name": "company",
       "status": "ok",
-      "seconds": 200.4
+      "seconds": 292.0
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 2.7,
+      "seconds": 3.4,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
