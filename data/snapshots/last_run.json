@@ -7,24 +7,24 @@
     "limit": null,
     "query": null
   },
-  "started_utc": "2026-12-03 22:14:54",
-  "finished_utc": "2026-12-03 22:15:34",
+  "started_utc": "2026-12-04 11:38:24",
+  "finished_utc": "2026-12-04 11:39:14",
   "exit_code": 1,
   "steps": [
     {
       "name": "prices",
       "status": "ok",
-      "seconds": 27.5
+      "seconds": 38.7
     },
     {
       "name": "macro",
       "status": "ok",
-      "seconds": 10.6
+      "seconds": 9.2
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 2.5,
+      "seconds": 1.9,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
@@ -32,7 +32,17 @@
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "$WBD.MX: possibly delisted; no price data found  (1d 2026-11-23 -> 2026-12-03)"
+      "message": "\n1 Failed download:"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "['OMAB.MX']: OperationalError('database is locked')"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "$WBD.MX: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-12-04)"
     },
     {
       "level": "ERROR",
@@ -42,12 +52,12 @@
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "['WBD.MX']: possibly delisted; no price data found  (1d 2026-11-23 -> 2026-12-03)"
+      "message": "['WBD.MX']: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-12-04)"
     },
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "$ROKU.MX: possibly delisted; no price data found  (1d 2026-11-23 -> 2026-12-03)"
+      "message": "$ROKU.MX: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-12-04)"
     },
     {
       "level": "ERROR",
@@ -57,7 +67,7 @@
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "['ROKU.MX']: possibly delisted; no price data found  (1d 2026-11-23 -> 2026-12-03)"
+      "message": "['ROKU.MX']: possibly delisted; no price data found  (1d 2026-11-24 -> 2026-12-04)"
     },
     {
       "level": "ERROR",
