@@ -1,30 +1,25 @@
 {
-  "task": "daily",
+  "task": "company",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": null,
+    "limit": 60,
     "query": null
   },
-  "started_utc": "2026-12-10 11:28:39",
-  "finished_utc": "2026-12-10 11:29:32",
+  "started_utc": "2026-12-11 04:21:53",
+  "finished_utc": "2026-12-11 04:26:23",
   "exit_code": 1,
   "steps": [
     {
-      "name": "prices",
+      "name": "company",
       "status": "ok",
-      "seconds": 41.2
-    },
-    {
-      "name": "macro",
-      "status": "ok",
-      "seconds": 8.3
+      "seconds": 267.5
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 3.5,
+      "seconds": 2.5,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
@@ -32,32 +27,12 @@
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "$WBD.MX: possibly delisted; no price data found  (1d 2026-11-30 -> 2026-12-10)"
+      "message": "PE&OLES.MX: No earnings dates found, symbol may be delisted"
     },
     {
       "level": "ERROR",
       "logger": "yfinance",
-      "message": "\n1 Failed download:"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "['WBD.MX']: possibly delisted; no price data found  (1d 2026-11-30 -> 2026-12-10)"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "$ROKU.MX: possibly delisted; no price data found  (1d 2026-11-30 -> 2026-12-10)"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "\n1 Failed download:"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "['ROKU.MX']: possibly delisted; no price data found  (1d 2026-11-30 -> 2026-12-10)"
+      "message": "POSADASA.MX: No earnings dates found, symbol may be delisted"
     },
     {
       "level": "ERROR",
