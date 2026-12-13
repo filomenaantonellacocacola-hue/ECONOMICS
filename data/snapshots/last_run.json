@@ -1,20 +1,20 @@
 {
-  "task": "company",
+  "task": "fundamentals",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": 60,
+    "limit": null,
     "query": null
   },
-  "started_utc": "2026-12-13 02:49:15",
-  "finished_utc": "2026-12-13 02:54:22",
+  "started_utc": "2026-12-13 03:30:02",
+  "finished_utc": "2026-12-13 03:33:19",
   "exit_code": 1,
   "steps": [
     {
-      "name": "company",
+      "name": "fundamentals",
       "status": "ok",
-      "seconds": 304.3
+      "seconds": 194.6
     },
     {
       "name": "snapshots",
