@@ -1,29 +1,34 @@
 {
-  "task": "fundamentals",
+  "task": "company",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": null,
+    "limit": 60,
     "query": null
   },
-  "started_utc": "2026-12-13 03:30:02",
-  "finished_utc": "2026-12-13 03:33:19",
+  "started_utc": "2026-12-15 08:35:41",
+  "finished_utc": "2026-12-15 08:40:58",
   "exit_code": 1,
   "steps": [
     {
-      "name": "fundamentals",
+      "name": "company",
       "status": "ok",
-      "seconds": 194.6
+      "seconds": 313.3
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 2.6,
+      "seconds": 3.5,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
   "warnings": [
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "FNOVA17.MX: No earnings dates found, symbol may be delisted"
+    },
     {
       "level": "ERROR",
       "logger": "econ.pipeline",
