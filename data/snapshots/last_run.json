@@ -1,29 +1,64 @@
 {
-  "task": "company",
+  "task": "daily",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": 60,
+    "limit": null,
     "query": null
   },
-  "started_utc": "2026-12-21 20:12:26",
-  "finished_utc": "2026-12-21 20:17:42",
+  "started_utc": "2026-12-22 04:04:35",
+  "finished_utc": "2026-12-22 04:05:27",
   "exit_code": 1,
   "steps": [
     {
-      "name": "company",
+      "name": "prices",
       "status": "ok",
-      "seconds": 313.7
+      "seconds": 41.2
+    },
+    {
+      "name": "macro",
+      "status": "ok",
+      "seconds": 9.3
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 2.0,
+      "seconds": 2.1,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
   "warnings": [
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "$WBD.MX: possibly delisted; no price data found  (1d 2026-12-12 -> 2026-12-21)"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "\n1 Failed download:"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "['WBD.MX']: possibly delisted; no price data found  (1d 2026-12-12 -> 2026-12-21)"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "$ROKU.MX: possibly delisted; no price data found  (1d 2026-12-12 -> 2026-12-21)"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "\n1 Failed download:"
+    },
+    {
+      "level": "ERROR",
+      "logger": "yfinance",
+      "message": "['ROKU.MX']: possibly delisted; no price data found  (1d 2026-12-12 -> 2026-12-21)"
+    },
     {
       "level": "ERROR",
       "logger": "econ.pipeline",
