@@ -1,74 +1,29 @@
 {
-  "task": "daily",
+  "task": "company",
   "args": {
     "start": null,
     "days": 10,
     "tickers": null,
-    "limit": null,
+    "limit": 60,
     "query": null
   },
-  "started_utc": "2026-12-30 03:39:40",
-  "finished_utc": "2026-12-30 03:40:25",
+  "started_utc": "2026-12-30 18:25:03",
+  "finished_utc": "2026-12-30 18:29:35",
   "exit_code": 1,
   "steps": [
     {
-      "name": "prices",
+      "name": "company",
       "status": "ok",
-      "seconds": 31.1
-    },
-    {
-      "name": "macro",
-      "status": "ok",
-      "seconds": 10.0
+      "seconds": 269.4
     },
     {
       "name": "snapshots",
       "status": "error",
-      "seconds": 3.9,
+      "seconds": 2.5,
       "error": "ZeroDivisionError: float division by zero"
     }
   ],
   "warnings": [
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "\n1 Failed download:"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "['CHDRAUIB.MX']: OperationalError('database is locked')"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "$WBD.MX: possibly delisted; no price data found  (1d 2026-12-20 -> 2026-12-29)"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "\n1 Failed download:"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "['WBD.MX']: possibly delisted; no price data found  (1d 2026-12-20 -> 2026-12-29)"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "$ROKU.MX: possibly delisted; no price data found  (1d 2026-12-20 -> 2026-12-29)"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "\n1 Failed download:"
-    },
-    {
-      "level": "ERROR",
-      "logger": "yfinance",
-      "message": "['ROKU.MX']: possibly delisted; no price data found  (1d 2026-12-20 -> 2026-12-29)"
-    },
     {
       "level": "ERROR",
       "logger": "econ.pipeline",
